@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Café y Magia - La Ruta | Proyecto para la materia de programación
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <meta
+      name="description"
+      content="Café y Magia: La Ruta del Eje es una experiencia turística cultural en el Paisaje Cultural Cafetero de Colombia, diseñada para viajeros internacionales y amantes del café."
+    />
+    <link rel="canonical" href="https://www.larutadelcafe.com" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+    <header class="site-header" aria-label="Encabezado del sitio">
+      <div class="header-inner">
+        <a href="#main-content" class="brand">CAFÉ Y MAGIA</a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#experiencias">Experiencias</a>
+          <a href="#cultura">Cultura</a>
+          <a href="#destinos">Destinos</a>
+          <a href="#plan">Plan</a>
+        </nav>
+        <div class="header-actions" aria-label="Selector de idioma">
+          <button class="lang-switch active" aria-pressed="true">ES</button>
+          <button class="lang-switch" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+    <main class="app" id="main-content">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-left">
+          <span class="hero-subtitle">Descubre el alma de Colombia</span>
+          <h1 class="hero-title">
+            CAFÉ<br />Y MAGIA<br /><span class="hero-title-accent"
+              >LA RUTA</span
+            >
+          </h1>
+          <p class="hero-desc">
+            Un viaje sensorial por el corazón del Paisaje Cultural Cafetero.
+            Tradición, aroma y paisajes que tocan el alma.
+          </p>
+          <a href="#experiencias" class="btn-hero">
+            EXPLORAR LA RUTA
+            <svg
+              class="btn-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+        <div class="hero-right">
+          <img
+            src="./images/paisaje-cafetero-colombiano.jpg"
+            alt="Paisaje cafetero colombiano"
+          />
+          <div class="hero-overlay"></div>
+          <span class="hero-decor">EJE</span>
+        </div>
+      </section>
+
+      <!-- Coffee Divider -->
+      <div class="coffee-divider">
+        <svg
+          class="coffee-divider-pattern"
+          width="100%"
+          height="100%"
+          preserveAspectRatio="none"
+        >
+          <pattern
+            id="coffee-pattern"
+            width="40"
+            height="40"
+            patternUnits="userSpaceOnUse"
+          >
+            <path
+              d="M0 20 Q10 10 20 20 T40 20"
+              stroke="white"
+              stroke-width="1"
+              fill="none"
+            />
+          </pattern>
+          <rect width="100%" height="100%" fill="url(#coffee-pattern)" />
+        </svg>
+      </div>
+
+      <!-- Stats Bar -->
+      <section class="stats-bar">
+        <div class="stats-line"></div>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value">2011</div>
+            <div class="stat-label">UNESCO Heritage Year</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">2,000m</div>
+            <div class="stat-label">Max Altitude</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">12+</div>
+            <div class="stat-label">Coffee Varieties</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">500+</div>
+            <div class="stat-label">Partner Fincas</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coffee Divider -->
+      <div class="coffee-divider">
+        <svg
+          class="coffee-divider-pattern"
+          width="100%"
+          height="100%"
+          preserveAspectRatio="none"
+        >
+          <pattern
+            id="coffee-pattern-2"
+            width="40"
+            height="40"
+            patternUnits="userSpaceOnUse"
+          >
+            <path
+              d="M0 20 Q10 10 20 20 T40 20"
+              stroke="white"
+              stroke-width="1"
+              fill="none"
+            />
+          </pattern>
+          <rect width="100%" height="100%" fill="url(#coffee-pattern-2)" />
+        </svg>
+      </div>
+
+      <!-- About -->
+      <section class="about">
+        <div class="about-pattern"></div>
+        <div class="about-content">
+          <div class="about-text">
+            <div class="about-badge">
+              <span class="about-line"></span>
+              <span class="about-badge-text">EL CORAZÓN DEL CAFÉ</span>
+            </div>
+            <h2 class="about-title">
+              DONDE LA TIERRA<br /><span class="about-title-light"
+                >SE HACE AROMA</span
+              >
+            </h2>
+            <p class="about-p">
+              Entre montañas verdes y niebla matutina, nace el mejor café suave
+              del mundo. El Eje Cafetero no es solo un lugar, es una tradición
+              viva que late en cada grano. Aquí, el tiempo se detiene para dar
+              paso al ritual de la cosecha, el secado al sol y la taza perfecta.
+            </p>
+            <p class="about-p">
+              Nuestra ruta te lleva más allá del turismo convencional. Te
+              invitamos a vivir la cultura cafetera desde adentro, con las manos
+              en la tierra y el corazón en las nubes.
+            </p>
+            <svg
+              class="about-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="48"
+              height="48"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+              <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+              <line x1="6" x2="6" y1="2" y2="4" />
+              <line x1="10" x2="10" y1="2" y2="4" />
+              <line x1="14" x2="14" y1="2" y2="4" />
+            </svg>
+            <div class="about-symbols" aria-label="Símbolos culturales del Eje Cafetero">
+              <div class="symbol-card">
+                <span class="symbol-icon">☕</span>
+                <p>Taza de café</p>
+              </div>
+              <div class="symbol-card">
+                <span class="symbol-icon">🌴</span>
+                <p>Palma de cera</p>
+              </div>
+              <div class="symbol-card">
+                <span class="symbol-icon">🎩</span>
+                <p>Sombrero aguadeño</p>
+              </div>
+              <div class="symbol-card">
+                <span class="symbol-icon">🦋</span>
+                <p>Mariposa amarilla</p>
+              </div>
+              <div class="symbol-card">
+                <span class="symbol-icon">🚙</span>
+                <p>Jeep Willys</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image-wrap">
+            <img
+              src="./images/manos-recolectando-cafe.jpg"
+              alt="Manos recolectando café"
+            />
+            <div class="about-accent-box">
+              <span>100%<br />COLOMBIANO</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coffee Divider -->
+      <div class="coffee-divider">
+        <svg
+          class="coffee-divider-pattern"
+          width="100%"
+          height="100%"
+          preserveAspectRatio="none"
+        >
+          <pattern
+            id="coffee-pattern-3"
+            width="40"
+            height="40"
+            patternUnits="userSpaceOnUse"
+          >
+            <path
+              d="M0 20 Q10 10 20 20 T40 20"
+              stroke="white"
+              stroke-width="1"
+              fill="none"
+            />
+          </pattern>
+          <rect width="100%" height="100%" fill="url(#coffee-pattern-3)" />
+        </svg>
+      </div>
+
+      <!-- Cultura del Café -->
+      <section class="culture" id="cultura">
+        <div class="section-intro">
+          <span class="section-label">La Cultura del Café</span>
+          <h2>Del grano a la taza: un recorrido cultural</h2>
+          <p>
+            Vive la experiencia del café desde la finca hasta la catación, con
+            historias de los recolectores y el ritual del Eje Cafetero.
+          </p>
+        </div>
+        <div class="culture-grid">
+          <article class="culture-card">
+            <span class="culture-step">01</span>
+            <h3>Cosecha artesanal</h3>
+            <p>
+              Cada cereza se selecciona a mano para conservar la calidad y la
+              tradición de las familias cafeteras.
+            </p>
+          </article>
+          <article class="culture-card">
+            <span class="culture-step">02</span>
+            <h3>Secado al sol</h3>
+            <p>
+              El proceso natural respeta el clima montañoso y el ritmo lento de
+              la finca, generando aromas únicos.
+            </p>
+          </article>
+          <article class="culture-card">
+            <span class="culture-step">03</span>
+            <h3>Catación guiada</h3>
+            <p>
+              Una sesión de cata revela notas frutales, florales y la hospitalidad
+              del café colombiano.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Destinos -->
+      <section class="destinos" id="destinos">
+        <div class="section-intro">
+          <span class="section-label">Destinos</span>
+          <h2>Pueblos Patrimonio y paisajes del Eje</h2>
+          <p>
+            Salento, Filandia, Manizales y Armenia son paradas llenas de color,
+            sabor y cultura auténtica.
+          </p>
+        </div>
+        <div class="destination-grid">
+          <article class="destination-card">
+            <h3>Salento</h3>
+            <p>Senderos de niebla, artesanías y el icónico Valle de Cocora.</p>
+          </article>
+          <article class="destination-card">
+            <h3>Filandia</h3>
+            <p>Balcones coloridos, gastronomía local y artesanías tradicionales.</p>
+          </article>
+          <article class="destination-card">
+            <h3>Manizales</h3>
+            <p>Cultura urbana, termales y miradores en la ruta del café.</p>
+          </article>
+          <article class="destination-card">
+            <h3>Armenia</h3>
+            <p>Centro cultural del Quindío con plazas, mercados y buen café.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experiences Gallery -->
+      <section class="experiences" id="experiencias">
+        <div class="experiences-header">
+          <h2 class="experiences-title">
+            EXPERIENCIAS <span class="text-red">ÚNICAS</span>
+          </h2>
+          <p class="experiences-desc">
+            Descubre la magia del Eje Cafetero a través de momentos diseñados
+            para despertar tus sentidos.
+          </p>
+        </div>
+        <div class="experiences-grid">
+          <div class="exp-card" data-color="colonial-red">
+            <img
+              src="./images/manos-recolectando-cafe.jpg"
+              alt="Recorrido por Fincas"
+            />
+            <div class="exp-overlay"></div>
+            <div class="exp-hover-bg"></div>
+            <div class="exp-content-default">
+              <span class="exp-category">Tradición</span>
+              <h3 class="exp-title">Recorrido por Fincas</h3>
+            </div>
+            <div class="exp-content-hover">
+              <span class="exp-category-hover">Tradición</span>
+              <h3 class="exp-title-hover">Recorrido por Fincas</h3>
+              <button class="exp-btn">
+                VER DETALLES
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="exp-card" data-color="emerald-deep">
+            <img src="./images/cata-origen.jpg" alt="Cata de Origen" />
+            <div class="exp-overlay"></div>
+            <div class="exp-hover-bg"></div>
+            <div class="exp-content-default">
+              <span class="exp-category">Experiencia Sensorial</span>
+              <h3 class="exp-title">Cata de Origen</h3>
+            </div>
+            <div class="exp-content-hover">
+              <span class="exp-category-hover">Experiencia Sensorial</span>
+              <h3 class="exp-title-hover">Cata de Origen</h3>
+              <button class="exp-btn">
+                VER DETALLES
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="exp-card" data-color="warm-gold">
+            <img src="./images/valle-cocora.jpg" alt="Valle de Cocora" />
+            <div class="exp-overlay"></div>
+            <div class="exp-hover-bg"></div>
+            <div class="exp-content-default">
+              <span class="exp-category">Naturaleza</span>
+              <h3 class="exp-title">Valle de Cocora</h3>
+            </div>
+            <div class="exp-content-hover">
+              <span class="exp-category-hover">Naturaleza</span>
+              <h3 class="exp-title-hover">Valle de Cocora</h3>
+              <button class="exp-btn">
+                VER DETALLES
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="exp-card" data-color="coffee-dark">
+            <img
+              src="./images/pueblos-patrimonio.jpg"
+              alt="Pueblos Patrimonio"
+            />
+            <div class="exp-overlay"></div>
+            <div class="exp-hover-bg"></div>
+            <div class="exp-content-default">
+              <span class="exp-category">Cultura</span>
+              <h3 class="exp-title">Pueblos Patrimonio</h3>
+            </div>
+            <div class="exp-content-hover">
+              <span class="exp-category-hover">Cultura</span>
+              <h3 class="exp-title-hover">Pueblos Patrimonio</h3>
+              <button class="exp-btn">
+                VER DETALLES
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="exp-card" data-color="colonial-red">
+            <img src="./images/gastronomia.jpg" alt="Gastronomía Cafetera" />
+            <div class="exp-overlay"></div>
+            <div class="exp-hover-bg"></div>
+            <div class="exp-content-default">
+              <span class="exp-category">Sabor Local</span>
+              <h3 class="exp-title">Gastronomía Cafetera</h3>
+            </div>
+            <div class="exp-content-hover">
+              <span class="exp-category-hover">Sabor Local</span>
+              <h3 class="exp-title-hover">Gastronomía Cafetera</h3>
+              <button class="exp-btn">
+                VER DETALLES
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="exp-card" data-color="emerald-deep">
+            <img src="./images/amanecer-cafetero.jpg" alt="Amanecer Cafetero" />
+            <div class="exp-overlay"></div>
+            <div class="exp-hover-bg"></div>
+            <div class="exp-content-default">
+              <span class="exp-category">Exclusivo</span>
+              <h3 class="exp-title">Amanecer Cafetero</h3>
+            </div>
+            <div class="exp-content-hover">
+              <span class="exp-category-hover">Exclusivo</span>
+              <h3 class="exp-title-hover">Amanecer Cafetero</h3>
+              <button class="exp-btn">
+                VER DETALLES
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coffee Divider -->
+      <div class="coffee-divider">
+        <svg
+          class="coffee-divider-pattern"
+          width="100%"
+          height="100%"
+          preserveAspectRatio="none"
+        >
+          <pattern
+            id="coffee-pattern-4"
+            width="40"
+            height="40"
+            patternUnits="userSpaceOnUse"
+          >
+            <path
+              d="M0 20 Q10 10 20 20 T40 20"
+              stroke="white"
+              stroke-width="1"
+              fill="none"
+            />
+          </pattern>
+          <rect width="100%" height="100%" fill="url(#coffee-pattern-4)" />
+        </svg>
+      </div>
+
+      <!-- Plan Ruta -->
+      <section class="plan-ruta" id="plan">
+        <div class="plan-header">
+          <h2 class="plan-title">
+            PLAN TU<br /><span class="text-red">RUTA</span>
+          </h2>
+          <p class="plan-desc">
+            Elige tu aventura ideal. Desde escapadas rápidas hasta inmersiones
+            profundas en la cultura cafetera.
+          </p>
+        </div>
+        <div class="plan-cards">
+          <div class="route-card route-card-classic">
+            <div class="route-icon route-icon-accent">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100"
+                height="100"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <span class="route-days">3 DÍAS / 2 NOCHES</span>
+            <h3 class="route-title">RUTA CLÁSICA</h3>
+            <p class="route-desc">
+              Lo esencial del Eje Cafetero. Visita a Salento, Valle de Cocora y
+              una finca tradicional.
+            </p>
+            <button class="route-btn route-btn-classic">RESERVAR AHORA</button>
+          </div>
+          <div class="route-card route-card-immersive">
+            <div class="route-icon route-icon-gold">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100"
+                height="100"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1"
+              >
+                <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                <line x1="16" x2="16" y1="2" y2="6" />
+                <line x1="8" x2="8" y1="2" y2="6" />
+                <line x1="3" x2="21" y1="10" y2="10" />
+              </svg>
+            </div>
+            <span class="route-days">5 DÍAS / 4 NOCHES</span>
+            <h3 class="route-title">RUTA INMERSIVA</h3>
+            <p class="route-desc">
+              Profundiza en la cultura. Incluye talleres de catación, visita a
+              Filandia y termales.
+            </p>
+            <button class="route-btn route-btn-dark">RESERVAR AHORA</button>
+          </div>
+          <div class="route-card route-card-premium">
+            <div class="route-icon route-icon-gold">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100"
+                height="100"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                />
+              </svg>
+            </div>
+            <span class="route-days">7 DÍAS / 6 NOCHES</span>
+            <h3 class="route-title">RUTA PREMIUM</h3>
+            <p class="route-desc">
+              La experiencia definitiva. Hospedaje en haciendas de lujo, vuelos
+              privados y gastronomía exclusiva.
+            </p>
+            <button class="route-btn route-btn-dark">RESERVAR AHORA</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h2 class="footer-title">
+              CAFÉ Y MAGIA<br /><span class="text-gold">LA RUTA DEL EJE</span>
+            </h2>
+            <p class="footer-desc">
+              Conectando corazones con la esencia de Colombia. Una experiencia
+              de turismo cultural de lujo en el Paisaje Cultural Cafetero.
+            </p>
+          </div>
+          <div class="footer-contact">
+            <h3 class="footer-heading">CONTACTO</h3>
+            <ul class="footer-list">
+              <li>
+                <svg
+                  class="footer-icon"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Pereira, Risaralda, Colombia
+              </li>
+              <li>
+                <svg
+                  class="footer-icon"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+                +57 (300) 123-4567
+              </li>
+              <li>
+                <svg
+                  class="footer-icon"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                hola@cafeymagia.co
+              </li>
+            </ul>
+          </div>
+          <div class="footer-social">
+            <h3 class="footer-heading">SÍGUENOS</h3>
+            <div class="footer-social-links">
+              <a href="#" class="footer-social-link" aria-label="Instagram">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="Facebook">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="footer-social-link" aria-label="Twitter">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Café y Magia. Todos los derechos reservados.</p>
+          <p class="footer-colombia">
+            HECHO CON ORGULLO COLOMBIANO
+            <span class="flag-dot flag-yellow"></span>
+            <span class="flag-dot flag-blue"></span>
+            <span class="flag-dot flag-red"></span>
+          </p>
+        </div>
+      </footer>
+    </main>
+    <script src="js/main.js"></script>
+  </body>
+</html>
